@@ -1,0 +1,26 @@
+
+[
+    {
+        "id": 1,
+        "img": {
+            "src": "/cappuccino.jpg",
+            "alt": "Cappucino"
+        },
+        "title": "Cappucino",
+        "price": 15.00,
+        "description": "A nice cappucino",
+        "quantity": 0
+
+    }, 
+    {
+        "id": 2,
+        "img": {
+            "src": "/cafeLatte.jpg",
+            "alt": "Cafe Latte"
+        },
+        "title": "Cafe Latte",
+        "price": 16.00,
+        "description": "A nice cafe latte",
+        "quantity": 0
+    }
+]
